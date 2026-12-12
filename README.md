@@ -1,5 +1,21 @@
 # Genz Cafe — Rooftop Ordering Prototype
 
+<!-- project-brief:start -->
+
+> **Problem I faced** — I needed a quick way to show how rooftop café ordering could work for customers and staff.
+
+**How I figured it out** — I made both sides clickable in a single browser prototype.
+
+**What I built** — A customer menu and ordering flow alongside an owner dashboard demo.
+
+**Workflow** — Browse the menu → try an order → switch to the owner view.
+
+**Tech used** — HTML, CSS, JavaScript, Vercel
+
+[Open live demo](https://genz-cafe-prototype.vercel.app)
+
+<!-- project-brief:end -->
+
 A static, interactive HTML prototype for demonstrating customer ordering and the restaurant owner dashboard.
 
 ## Run locally
